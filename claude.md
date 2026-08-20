@@ -427,3 +427,8 @@ Prioritize:
 6. Simplicity
 7. Performance
 8. Scalability
+
+## Rules learned from prompting drill (FL-0X)
+- Always specify exact validation behavior (when errors show, what triggers them) — vague prompts skip this
+- Explicitly ask for accessibility (labels, aria attributes) — AI doesn't add these by default without being told
+- Always request tests + run them — catches bugs that "looks right" visually hides
