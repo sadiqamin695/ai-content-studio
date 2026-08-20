@@ -1,8 +1,9 @@
 import { render, screen } from '@testing-library/react';
 import App from './App';
 
-test('renders learn react link', () => {
+test('renders generator settings form', () => {
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+  expect(screen.getByRole('heading', { name: /blog generator/i })).toBeInTheDocument();
+  expect(screen.getByLabelText(/topic/i)).toBeInTheDocument();
+  expect(screen.getByRole('button', { name: /generate content/i })).toBeInTheDocument();
 });
